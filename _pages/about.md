@@ -42,7 +42,7 @@ Looking for highly motivated undergraduate or postgraduate students aiming to pe
 
 这是[[**常见问题汇总**](https://jiabinbin-ai.github.io/For-Students/)]和[[**入组基础**](https://jiabinbin-ai.github.io/preparation/)]，如果确认自己适合本课题组，请发邮件与我联系，来信请附个人简历.
 
-[**NOTE for International Master Applicants**](https://jiabinbin-ai.github.io/internatioalapplicants/)
+[**NOTE for International Master Applicants**](https://jiabinbin-ai.github.io/internationalapplicants/)
 
 Contact Information
 ------
